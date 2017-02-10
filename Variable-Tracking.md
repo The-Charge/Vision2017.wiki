@@ -25,6 +25,7 @@ halfFoView - Half of the field of view in inches
 dist2Target - Calculated distance to the target in inches
 
 
+-------------------------------------------------------------------------------------------
 
 
 gp - GripPipeline Object
