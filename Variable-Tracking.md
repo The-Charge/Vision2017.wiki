@@ -42,3 +42,19 @@ gp - GripPipeline Object
 
 [final] HI_LUM - [163.62...]
 
+
+-----------------------------------------------------------------
+
+
+maxDiffX - (add explanation)
+
+
+LastxAvg - (add explanation)
+
+
+vLineSet - How many sets of vertical lines are observed
+
+
+-----------------------------------------------------------------------
+
+
