@@ -7,6 +7,8 @@ camera - VideoCapture used to read from the camera to _image_
 
 lines - Arraylist full of output from _gp_
 
+edgeID - Array of three character strings that stores the relationships between the lines
+
 ---------------------------------------------------------------------
 
 pxlWidth - Width of _image_
