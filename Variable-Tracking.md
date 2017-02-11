@@ -1,12 +1,17 @@
 This wiki keeps track of the variables in HelloOCV.java
+--------------------------------------------------------------------------
 
 image - Mat representing the input
 
-camera - VideoCapture used to read from the camera to image
+camera - VideoCapture used to read from the camera to _image_
 
-pxlWidth - Width of image
+lines - Arraylist full of output from _gp_
 
-pxlHeight - Height of image
+---------------------------------------------------------------------
+
+pxlWidth - Width of _image_
+
+pxlHeight - Height of _image_
 
 ocvLineCount - number of lines from original GripPipeline
 
