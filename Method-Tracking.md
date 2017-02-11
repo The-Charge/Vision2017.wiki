@@ -1,3 +1,3 @@
 processSingleImage - *processes an image*
 -------------------------------------------------------
-initializes GripPipeline with [image](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking),
+initializes GripPipeline with [image](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [loHue](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [hiHue](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [loSat](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [hiSat](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [loLum](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [hiLum](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), 
