@@ -30,17 +30,17 @@ dist2Target - Calculated distance to the target in inches
 
 gp - GripPipeline Object
 
-[final] LO_HUE - [74]
+[final] loHue - [74]
 
-[final] HI_HUE - [96]
+[final] hiHue - [96]
 
-[final] LO_SAT - [45.86...]
+[final] loSat - [45.86...]
 
-[final] HI_SAT - [140]
+[final] hiSat - [140]
 
-[final] LO_LUM - [80.26...]
+[final] loLum - [80.26...]
 
-[final] HI_LUM - [163.62...]
+[final] hiHum - [163.62...]
 
 
 -----------------------------------------------------------------
