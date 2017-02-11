@@ -30,17 +30,17 @@ dist2Target - Calculated distance to the target in inches
 
 gp - GripPipeline Object
 
-[final] loHue - [74]
+loHue - [74]
 
-[final] hiHue - [96]
+hiHue - [96]
 
-[final] loSat - [45.86...]
+loSat - [45.86...]
 
-[final] hiSat - [140]
+hiSat - [140]
 
-[final] loLum - [80.26...]
+loLum - [80.26...]
 
-[final] hiHum - [163.62...]
+hiHum - [163.62...]
 
 
 -----------------------------------------------------------------
@@ -49,7 +49,7 @@ gp - GripPipeline Object
 maxDiffX - (add explanation)
 
 
-LastxAvg - (add explanation)
+lastxAvg - (add explanation)
 
 
 vLineSet - How many sets of vertical lines are observed
@@ -57,4 +57,24 @@ vLineSet - How many sets of vertical lines are observed
 
 -----------------------------------------------------------------------
 
+totalizedVerticalLen - containing total lengths of each line group
 
+nominalVerticalLineX - containing average X values
+
+*parallel arrays 
+
+-----------------------------------------------------------------------
+
+LastAdjVerticalLine - position of the preceding vertical line
+
+firstAdjVerticalLine - position of the first line in the grouping
+
+-----------------------------------------------------------------------
+
+yMinVerticalLine - minimum y coordinate of the particular vertical line
+
+yMaxVerticalLine - maximum y coordinate of the particular vertical line
+
+yMinVerticalLineSet - minimum y coordinate of the particular vertical line set
+
+yMaxVerticalLineSet - maximum y coordinate of the particular vertical line set
