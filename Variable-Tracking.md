@@ -1,5 +1,9 @@
 This wiki keeps track of the variables in HelloOCV.java
 
+image - Mat representing the input
+
+camera - VideoCapture used to read from the camera to image
+
 pxlWidth - Width of image
 
 pxlHeight - Height of image
