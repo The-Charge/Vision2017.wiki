@@ -9,6 +9,7 @@ lines - Arraylist full of output from _gp_
 
 edgeID - Array of three character strings that stores the relationships between the lines
 
+targetLines - Array of all the lines in _lines_
 ---------------------------------------------------------------------
 
 pxlWidth - Width of _image_
