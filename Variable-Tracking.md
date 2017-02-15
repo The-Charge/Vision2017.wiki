@@ -52,7 +52,7 @@ hiSat - [140]
 
 loLum - [80.26...]
 
-hiHum - [163.62...]
+hiLum - [163.62...]
 
 
 -----------------------------------------------------------------
@@ -81,7 +81,12 @@ LastAdjVerticalLine - position of the preceding vertical line
 
 firstAdjVerticalLine - position of the first line in the grouping
 
------------------------------------------------------------------------
+
+
+Instantiated in [processSingleImage](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking) 
+-----------------------------------------------------------------------------
+
+totalizedVertica;
 
 yMinVerticalLine - minimum y coordinate of the particular vertical line
 
@@ -90,3 +95,13 @@ yMaxVerticalLine - maximum y coordinate of the particular vertical line
 yMinVerticalLineSet - minimum y coordinate of the particular vertical line set
 
 yMaxVerticalLineSet - maximum y coordinate of the particular vertical line set
+
+xMinVerticalLine - minimum y coordinate of the particular vertical line
+
+xMaxVerticalLine - maximum y coordinate of the particular vertical line
+
+xMinVerticalLineSet - minimum y coordinate of the particular vertical line set
+
+xMaxVerticalLineSet - maximum y coordinate of the particular vertical line set
+
+
