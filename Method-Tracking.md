@@ -18,5 +18,20 @@ calls [outputOverlayedLines](https://github.com/The-Charge/Vision2017/wiki/Metho
 
 calls [groupVerticalLines](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking)
 
+calls [findLongestContinguousVLines](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking) with edgeID, targetLines, nominalVerticalLineX, yMinVerticalLineSet, yMaxVerticalLineSet, xMinHorizontalLine, xMaxHorizontalLine, xMinHorizontalLineSet, xMaxHorizontalLineSet
+
+calls [findLineFit](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking) with [image](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [edgeID](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking), [targetLines](https://github.com/The-Charge/Vision2017/wiki/Variable-Tracking)
+
+calls [saveLineData](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking) with xAvgDiff, edgeID, targetLines, totalizedVerticalLen, nominalVerticalLineX, yMinVerticalLineSet, yMaxVerticalLineSet, xMinHorizontalLineSet, xMaxHorizontalLineSet
+
+calls [printLineFit](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking)
+
+calls [calcAngOfIncR](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking)
+
+calls [calcTargetDistance](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking)
+
+calls [recordAnalysisResults](https://github.com/The-Charge/Vision2017/wiki/Method-Tracking)
 
 
+showImageInfo - 
+--------------------------------------------------------------------------------
